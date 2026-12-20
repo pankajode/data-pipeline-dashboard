@@ -1,0 +1,241 @@
+order_id,order_date,customer_id,customer_email,country,product,category,quantity,unit_price,discount_pct,status
+ORD-1001,2026-10-27,CUST-002,customer2@example.com,United States,Mechanical Keyboard,Electronics,1,129.0,0,completed
+ORD-1002,2026-12-06,CUST-006,customer6@example.com,CA,Dumbbell Pair,Fitness,1,59.0,0,completed
+ORD-1003,2026-12-08,CUST-033,customer33@example.com,US,Standing Desk,Furniture,2,399.0,0,completed
+ORD-1004,2026-10-20,CUST-027,customer27@example.com,CA,Dumbbell Pair,Fitness,2,59.0,0,completed
+ORD-1005,2026-10-12,CUST-049,customer49@example.com,US,Wireless Headphones,Electronics,2,79.99,0,completed
+ORD-1006,2026-11-04,CUST-049,customer49@example.com,US,Standing Desk,Furniture,1,399.0,5,completed
+ORD-1007,2026-10-25,CUST-039,customer39@example.com,US,Notebook Set,Stationery,1,18.25,15,completed
+ORD-1008,2026-11-09,CUST-060,customer60@example.com,US,Mechanical Keyboard,Electronics,2,129.0,0,pending
+ORD-1009,2026-11-07,CUST-057,customer57@example.com,UK,Water Bottle,Fitness,1,22.5,15,completed
+ORD-1010,2026-10-29,CUST-050,customer50@example.com,US,Standing Desk,Furniture,1,399.0,0,completed
+ORD-1011,2026-11-07,CUST-041,not-an-email,United States,Yoga Mat,Fitness,1,34.95,0,completed
+ORD-1012,2026-12-18,CUST-045,customer45@example.com,US,Ergonomic Chair,Furniture,1,249.99,10,completed
+ORD-1013,2026-10-23,CUST-047,customer47@example.com,United States,Dumbbell Pair,Fitness,2,59.0,5,completed
+ORD-1014,2026-12-18,CUST-015,customer15@example.com,India,Dumbbell Pair,Fitness,1,59.0,0,pending
+ORD-1015,2026-10-26,CUST-026,customer26@example.com,US,Notebook Set,Stationery,1,18.25,10,pending
+ORD-1016,2026-12-14,CUST-014,customer14@example.com,CA,Notebook Set,Stationery,2,18.25,15,completed
+ORD-1017,2026-10-23,CUST-009,customer9@example.com,US,Ergonomic Chair,Furniture,2,249.99,10,completed
+ORD-1018,2026-12-05,CUST-028,customer28@example.com,CA,Water Bottle,Fitness,1,22.5,0,cancelled
+ORD-1019,2026-11-24,CUST-033,customer33@example.com,US,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1020,2026-12-18,CUST-051,customer51@example.com,CA,USB-C Hub,Electronics,2,49.5,0,completed
+ORD-1021,2026-11-28,CUST-030,customer30@example.com,India,Water Bottle,Fitness,2,22.5,0,completed
+ORD-1022,2026-11-29,CUST-044,customer44@example.com,US,Mechanical Keyboard,Electronics,1,129.0,15,completed
+ORD-1023,2026-10-12,CUST-028,customer28@example.com,CA,Ergonomic Chair,Furniture,1,249.99,15,pending
+ORD-1024,2026-10-14,CUST-033,customer33@example.com,UK,Ergonomic Chair,Furniture,1,249.99,15,completed
+ORD-1025,2026-10-17,CUST-039,customer39@example.com,United States,Dumbbell Pair,Fitness,1,59.0,0,completed
+ORD-1025,2026-09-22,CUST-059,customer59@example.com,UK,Dumbbell Pair,Fitness,1,59.0,5,completed
+ORD-1027,2026-10-31,CUST-057,customer57@example.com,United States,Notebook Set,Stationery,1,18.25,0,pending
+ORD-1028,2026-11-23,CUST-006,customer6@example.com,US,Mechanical Keyboard,Electronics,1,129.0,10,completed
+ORD-1029,2026-11-21,CUST-043,customer43@example.com,UK,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1030,2026-10-19,CUST-028,customer28@example.com,UK,Water Bottle,Fitness,3,22.5,15,completed
+ORD-1031,2026-12-16,CUST-026,customer26@example.com,US,Ergonomic Chair,Furniture,1,249.99,5,pending
+ORD-1032,2026-10-23,CUST-008,customer8@example.com,United States,Yoga Mat,Fitness,1,34.95,0,completed
+ORD-1033,2026-12-06,CUST-015,customer15@example.com,United States,Dumbbell Pair,Fitness,1,59.0,0,completed
+ORD-1034,2026-09-30,CUST-015,customer15@example.com,US,Wireless Headphones,Electronics,1,79.99,0,completed
+ORD-1035,2026-11-23,CUST-043,customer43@example.com,United States,Ergonomic Chair,Furniture,2,249.99,0,completed
+ORD-1036,2026-11-21,CUST-037,customer37@example.com,United States,Water Bottle,Fitness,2,22.5,5,completed
+ORD-1037,2026-11-16,CUST-043,customer43@example.com,India,Mechanical Keyboard,Electronics,2,129.0,5,completed
+ORD-1038,2026-12-14,CUST-044,customer44@example.com,US,Wireless Headphones,Electronics,1,79.99,0,completed
+ORD-1039,2026-10-05,CUST-052,customer52@example.com,United States,Notebook Set,Stationery,1,18.25,0,completed
+ORD-1040,2026-10-15,CUST-028,customer28@example.com,India,USB-C Hub,Electronics,2,49.5,0,pending
+ORD-1041,2026-12-01,CUST-029,customer29@example.com,US,Mechanical Keyboard,Electronics,-2,129.0,15,cancelled
+ORD-1042,2026-10-22,CUST-006,customer6@example.com,United States,Wireless Headphones,Electronics,2,79.99,5,completed
+ORD-1043,2026-09-29,CUST-058,customer58@example.com,United States,Gel Pens 12-Pack,Stationery,2,12.99,0,cancelled
+ORD-1044,2026-11-19,CUST-060,customer60@example.com,India,Ergonomic Chair,Furniture,2,249.99,15,refunded
+ORD-1045,2026-11-23,CUST-043,customer43@example.com,United States,Dumbbell Pair,Fitness,1,59.0,0,completed
+ORD-1046,2026-11-30,CUST-038,customer38@example.com,US,Wireless Headphones,Electronics,3,79.99,0,completed
+ORD-1047,2026-11-25,CUST-031,customer31@example.com,US,Water Bottle,Fitness,2,22.5,0,completed
+ORD-1048,2026-10-15,CUST-006,customer6@example.com,US,Dumbbell Pair,Fitness,2,59.0,0,completed
+ORD-1049,2026-10-07,CUST-026,customer26@example.com,UK,Standing Desk,Furniture,1,399.0,10,completed
+ORD-1050,2026-11-14,CUST-006,customer6@example.com,US,Water Bottle,Fitness,2,22.5,10,completed
+ORD-1051,2026-12-16,CUST-014,customer14@example.com,US,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1052,2026-12-13,CUST-043,customer43@example.com,India,USB-C Hub,Electronics,2,49.5,0,refunded
+ORD-1053,2026-11-19,CUST-001,customer1@example.com,UK,Mechanical Keyboard,Electronics,2,129.0,0,completed
+ORD-1054,2026-10-25,CUST-033,customer33@example.com,United States,Standing Desk,Furniture,1,399.0,0,pending
+ORD-1055,2026-10-12,CUST-019,customer19@example.com,CA,Notebook Set,Stationery,2,18.25,15,completed
+ORD-1056,2026-12-16,CUST-001,customer1@example.com,US,Dumbbell Pair,Fitness,2,59.0,0,shipped-ish
+ORD-1057,2026-10-09,CUST-057,customer57@example.com,India,Mechanical Keyboard,Electronics,1,129.0,0,completed
+ORD-1058,2026-10-28,CUST-018,customer18@example.com,UK,USB-C Hub,Electronics,1,49.5,15,completed
+ORD-1059,2026-11-23,CUST-033,customer33@example.com,India,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1060,2026-09-22,CUST-003,customer3@example.com,India,Ergonomic Chair,Furniture,1,249.99,15,cancelled
+ORD-1061,2026-11-17,CUST-048,customer48@example.com,UK,USB-C Hub,Electronics,3,49.5,5,completed
+ORD-1062,2026-12-19,CUST-005,customer5@example.com,United States,Mechanical Keyboard,Electronics,2,129.0,0,pending
+ORD-1063,2026-10-10,CUST-036,customer36@example.com,CA,Water Bottle,Fitness,1,22.5,0,completed
+ORD-1064,2026-11-06,CUST-058,customer58@example.com,United States,Wireless Headphones,Electronics,3,79.99,0,completed
+ORD-1065,2026-12-02,CUST-050,customer50@example.com,US,Notebook Set,Stationery,2,18.25,10,completed
+ORD-1066,2026-10-12,CUST-056,customer56@example.com,US,Standing Desk,Furniture,1,399.0,5,completed
+ORD-1067,2026-11-13,CUST-051,customer51@example.com,US,Notebook Set,Stationery,3,18.25,15,completed
+ORD-1068,2026-12-20,CUST-011,customer11@example.com,US,Ergonomic Chair,Furniture,2,249.99,0,pending
+ORD-1069,2026-11-19,CUST-013,customer13@example.com,India,Standing Desk,Furniture,1,399.0,0,completed
+ORD-1070,2026-11-03,CUST-026,customer26@example.com,India,Standing Desk,Furniture,1,399.0,0,completed
+ORD-1071,2027-01-19,CUST-026,customer26@example.com,US,Dumbbell Pair,Fitness,2,59.0,0,refunded
+ORD-1072,2026-10-25,CUST-057,customer57@example.com,United States,Mechanical Keyboard,Electronics,2,129.0,0,completed
+ORD-1073,2026-11-05,CUST-028,customer28@example.com,US,Water Bottle,Fitness,1,22.5,5,completed
+ORD-1074,2026-11-10,CUST-008,customer8@example.com,UK,Dumbbell Pair,Fitness,1,59.0,0,completed
+ORD-1075,2026-11-27,CUST-001,customer1@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,15,completed
+ORD-1076,2026-11-16,CUST-024,customer24@example.com,US,Standing Desk,Furniture,3,399.0,0,completed
+ORD-1077,2026-10-30,CUST-047,customer47@example.com,UK,Mechanical Keyboard,Electronics,1,129.0,15,completed
+ORD-1078,2026-10-29,CUST-045,customer45@example.com,UK,Gel Pens 12-Pack,Stationery,1,12.99,0,completed
+ORD-1079,2026-10-14,CUST-044,customer44@example.com,UK,Gel Pens 12-Pack,Stationery,2,12.99,0,completed
+ORD-1080,2026-10-28,CUST-020,customer20@example.com,United States,Wireless Headphones,Electronics,2,79.99,10,completed
+ORD-1081,2026-11-17,CUST-030,customer30@example.com,CA,Notebook Set,Stationery,3,18.25,0,completed
+ORD-1082,2026-10-02,CUST-043,customer43@example.com,India,USB-C Hub,Electronics,2,49.5,15,completed
+ORD-1083,2026-10-22,CUST-006,customer6@example.com,US,Notebook Set,Stationery,1,18.25,0,completed
+ORD-1084,2026-09-27,CUST-002,customer2@example.com,United States,USB-C Hub,Electronics,2,49.5,10,pending
+ORD-1085,2026-11-14,CUST-030,customer30@example.com,US,Mechanical Keyboard,Electronics,2,129.0,0,completed
+ORD-1086,2026-11-12,CUST-032,customer32@example.com,United States,Gel Pens 12-Pack,Stationery,1,,15,completed
+ORD-1087,2026-11-15,CUST-050,customer50@example.com,United States,Mechanical Keyboard,Electronics,1,129.0,15,completed
+ORD-1088,2026-10-23,CUST-036,customer36@example.com,US,Wireless Headphones,Electronics,1,79.99,5,completed
+ORD-1089,2026-11-28,CUST-043,customer43@example.com,UK,Yoga Mat,Fitness,2,34.95,0,refunded
+ORD-1090,2026-11-25,CUST-040,customer40@example.com,CA,Yoga Mat,Fitness,2,34.95,5,pending
+ORD-1091,2026-10-25,CUST-029,customer29@example.com,US,Yoga Mat,Fitness,1,34.95,15,completed
+ORD-1092,2026-12-11,CUST-032,customer32@example.com,United States,Dumbbell Pair,Fitness,1,59.0,5,completed
+ORD-1093,2026-10-26,CUST-016,customer16@example.com,India,Ergonomic Chair,Furniture,1,249.99,10,completed
+ORD-1094,2026-11-10,CUST-015,customer15@example.com,US,USB-C Hub,Electronics,1,49.5,15,completed
+ORD-1095,2026-11-03,CUST-027,customer27@example.com,UK,Gel Pens 12-Pack,Stationery,2,12.99,5,completed
+ORD-1096,2026-12-05,CUST-025,customer25@example.com,US,Gel Pens 12-Pack,Stationery,1,12.99,10,completed
+ORD-1097,2026-10-30,CUST-023,customer23@example.com,US,Wireless Headphones,Electronics,2,79.99,5,completed
+ORD-1098,2026-12-08,CUST-052,customer52@example.com,United States,Dumbbell Pair,Fitness,2,59.0,0,completed
+ORD-1099,2026-11-10,CUST-002,customer2@example.com,India,Yoga Mat,Fitness,3,34.95,15,completed
+ORD-1100,2026-11-20,CUST-054,customer54@example.com,United States,USB-C Hub,Electronics,2,49.5,10,completed
+ORD-1101,2026-12-03,CUST-038,customer38@example.com,US,Gel Pens 12-Pack,Stationery,1,12.99,150,completed
+ORD-1102,2026-11-20,CUST-056,customer56@example.com,United States,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1103,2026-11-02,CUST-030,customer30@example.com,India,Standing Desk,Furniture,2,399.0,0,completed
+ORD-1104,2026-10-02,CUST-017,customer17@example.com,CA,Gel Pens 12-Pack,Stationery,1,12.99,15,completed
+ORD-1105,2026-12-14,CUST-015,customer15@example.com,US,Notebook Set,Stationery,3,18.25,0,completed
+ORD-1106,2026-09-24,CUST-013,customer13@example.com,UK,Standing Desk,Furniture,1,399.0,0,completed
+ORD-1107,2026-10-19,CUST-037,customer37@example.com,CA,Mechanical Keyboard,Electronics,3,129.0,0,completed
+ORD-1108,2026-12-08,CUST-039,customer39@example.com,US,USB-C Hub,Electronics,3,49.5,0,completed
+ORD-1109,2026-10-05,CUST-020,customer20@example.com,UK,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1110,2026-10-17,CUST-026,customer26@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,15,pending
+ORD-1111,2026-12-20,CUST-007,customer7@example.com,US,Standing Desk,Furniture,1,399.0,15,completed
+ORD-1112,2026-12-03,CUST-051,customer51@example.com,US,Mechanical Keyboard,Electronics,1,129.0,0,completed
+ORD-1113,2026-11-25,CUST-005,customer5@example.com,US,Notebook Set,Stationery,1,18.25,0,pending
+ORD-1114,2026-11-16,CUST-007,customer7@example.com,India,Yoga Mat,Fitness,3,34.95,5,completed
+ORD-1115,2026-11-27,CUST-012,customer12@example.com,US,Gel Pens 12-Pack,Stationery,1,12.99,10,completed
+ORD-1116,2026-11-22,CUST-050,customer50@example.com,CA,Dumbbell Pair,Fitness,2,59.0,15,completed
+ORD-1117,2026-10-23,CUST-055,customer55@example.com,US,Notebook Set,Stationery,1,18.25,0,pending
+ORD-1118,2026-11-20,CUST-049,customer49@example.com,UK,Standing Desk,Furniture,2,399.0,15,completed
+ORD-1119,2026-11-02,CUST-032,customer32@example.com,United States,Wireless Headphones,Electronics,2,79.99,0,completed
+ORD-1120,2026-10-27,CUST-022,customer22@example.com,UK,Ergonomic Chair,Furniture,3,249.99,0,completed
+ORD-1121,2026-10-02,CUST-013,,United States,Dumbbell Pair,Fitness,3,59.0,5,completed
+ORD-1122,2026-11-21,CUST-045,customer45@example.com,US,Standing Desk,Furniture,3,399.0,5,completed
+ORD-1123,2026-10-29,CUST-006,customer6@example.com,United States,Wireless Headphones,Electronics,2,79.99,15,completed
+ORD-1124,2026-11-21,CUST-024,customer24@example.com,UK,Water Bottle,Fitness,2,22.5,0,completed
+ORD-1125,2026-11-06,CUST-022,customer22@example.com,US,Dumbbell Pair,Fitness,2,59.0,0,completed
+ORD-1126,2026-10-16,CUST-008,customer8@example.com,India,Standing Desk,Furniture,1,399.0,15,completed
+ORD-1127,2026-10-19,CUST-013,customer13@example.com,US,USB-C Hub,Electronics,2,49.5,0,completed
+ORD-1128,2026-10-28,CUST-039,customer39@example.com,US,Dumbbell Pair,Fitness,1,59.0,0,completed
+ORD-1129,2026-09-23,CUST-020,customer20@example.com,US,USB-C Hub,Electronics,2,49.5,0,completed
+ORD-1130,2026-10-29,CUST-036,customer36@example.com,US,Wireless Headphones,Electronics,1,79.99,15,pending
+ORD-1131,2026-09-23,CUST-007,customer7@example.com,UK,Yoga Mat,Fitness,1,34.95,5,completed
+ORD-1132,2026-09-28,CUST-012,customer12@example.com,India,Notebook Set,Stationery,2,18.25,0,pending
+ORD-1133,2026-10-01,CUST-032,customer32@example.com,UK,Gel Pens 12-Pack,Stationery,3,12.99,15,completed
+ORD-1134,2026-12-03,CUST-052,customer52@example.com,India,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1135,2026-12-07,CUST-039,customer39@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,0,completed
+ORD-1136,2026-11-17,CUST-029,customer29@example.com,India,Gel Pens 12-Pack,Stationery,2,12.99,5,completed
+ORD-1137,2026-12-09,CUST-004,customer4@example.com,US,Water Bottle,Fitness,1,22.5,0,completed
+ORD-1138,2026-10-02,CUST-043,customer43@example.com,United States,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1139,2026-11-13,CUST-001,customer1@example.com,CA,USB-C Hub,Electronics,3,49.5,10,completed
+ORD-1140,2026-10-28,CUST-015,customer15@example.com,US,Wireless Headphones,Electronics,1,79.99,15,pending
+ORD-1141,2026-10-21,CUST-044,customer44@example.com,India,Mechanical Keyboard,Electronics,3,129.0,10,completed
+ORD-1142,2026-10-06,CUST-028,customer28@example.com,UK,Standing Desk,Furniture,1,399.0,15,completed
+ORD-1143,2026-10-10,CUST-053,customer53@example.com,US,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1144,2026-12-03,CUST-048,customer48@example.com,India,Water Bottle,Fitness,2,22.5,0,completed
+ORD-1145,2026-11-12,CUST-045,customer45@example.com,India,Ergonomic Chair,Furniture,2,249.99,10,completed
+ORD-1146,2026-09-27,CUST-039,customer39@example.com,CA,Mechanical Keyboard,Electronics,3,129.0,0,completed
+ORD-1147,2026-10-21,CUST-006,customer6@example.com,US,Wireless Headphones,Electronics,2,79.99,10,refunded
+ORD-1148,2026-09-27,CUST-037,customer37@example.com,US,Ergonomic Chair,Furniture,1,249.99,5,completed
+ORD-1149,2026-10-27,CUST-059,customer59@example.com,United States,Yoga Mat,Fitness,2,34.95,5,completed
+ORD-1150,2026-11-21,CUST-006,customer6@example.com,India,Yoga Mat,Fitness,2,34.95,0,completed
+ORD-1151,2026-10-12,CUST-055,customer55@example.com,India,Mechanical Keyboard,Electronics,2,129.0,15,completed
+ORD-1152,2026-12-01,CUST-053,customer53@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,0,completed
+ORD-1153,2026-11-12,CUST-008,customer8@example.com,US,Notebook Set,Stationery,2,18.25,0,completed
+ORD-1154,2026-11-13,CUST-030,customer30@example.com,US,Dumbbell Pair,Fitness,1,59.0,10,completed
+ORD-1155,2026-11-17,CUST-041,customer41@example.com,US,Yoga Mat,Fitness,1,34.95,0,completed
+ORD-1156,2026-10-28,CUST-060,customer60@example.com,CA,USB-C Hub,Electronics,3,49.5,5,completed
+ORD-1157,2026-10-22,CUST-052,customer52@example.com,US,Water Bottle,Fitness,1,22.5,0,completed
+ORD-1158,2026-10-03,CUST-027,customer27@example.com,United States,Dumbbell Pair,Fitness,1,59.0,5,refunded
+ORD-1159,2026-10-29,CUST-032,customer32@example.com,UK,USB-C Hub,Electronics,3,49.5,0,completed
+ORD-1160,2026-10-23,CUST-031,customer31@example.com,CA,Yoga Mat,Fitness,2,34.95,0,completed
+ORD-1161,2026-10-09,CUST-033,customer33@example.com,US,Water Bottle,Fitness,1,22.5,0,completed
+ORD-1162,2026-11-25,CUST-022,customer22@example.com,India,Gel Pens 12-Pack,Stationery,1,12.99,0,completed
+ORD-1163,2026-12-15,CUST-038,customer38@example.com,CA,Water Bottle,Fitness,1,22.5,5,completed
+ORD-1164,2026-12-01,CUST-022,customer22@example.com,US,Notebook Set,Stationery,2,18.25,5,completed
+ORD-1165,2026-10-16,CUST-056,customer56@example.com,US,Notebook Set,Stationery,1,18.25,10,completed
+ORD-1166,2026-11-01,CUST-003,customer3@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,15,refunded
+ORD-1167,2026-12-15,CUST-025,customer25@example.com,US,Gel Pens 12-Pack,Stationery,3,12.99,0,completed
+ORD-1168,2026-11-25,CUST-009,customer9@example.com,UK,Wireless Headphones,Electronics,1,79.99,0,pending
+ORD-1169,2026-11-28,CUST-007,customer7@example.com,CA,Yoga Mat,Fitness,1,34.95,15,completed
+ORD-1170,2026-11-21,CUST-005,customer5@example.com,US,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1171,2026-10-02,CUST-042,customer42@example.com,US,Gel Pens 12-Pack,Stationery,1,12.99,15,pending
+ORD-1172,2026-12-11,CUST-021,customer21@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,10,completed
+ORD-1173,2026-12-11,CUST-016,customer16@example.com,US,Mechanical Keyboard,Electronics,1,129.0,0,completed
+ORD-1174,2026-12-12,CUST-007,customer7@example.com,US,Gel Pens 12-Pack,Stationery,1,12.99,5,completed
+ORD-1175,2026-09-25,CUST-058,customer58@example.com,US,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1176,2026-10-10,CUST-028,customer28@example.com,United States,Notebook Set,Stationery,2,18.25,5,completed
+ORD-1177,2026-10-14,CUST-011,customer11@example.com,US,USB-C Hub,Electronics,2,49.5,5,completed
+ORD-1178,2026-12-05,CUST-032,customer32@example.com,United States,Standing Desk,Furniture,1,399.0,5,completed
+ORD-1179,2026-12-16,CUST-017,customer17@example.com,US,Yoga Mat,Fitness,2,34.95,0,completed
+ORD-1180,2026-11-17,CUST-005,customer5@example.com,India,USB-C Hub,Electronics,2,49.5,0,completed
+ORD-1181,2026-10-24,CUST-045,customer45@example.com,CA,Gel Pens 12-Pack,Stationery,1,12.99,0,cancelled
+ORD-1182,2026-10-22,CUST-007,customer7@example.com,CA,Yoga Mat,Fitness,2,34.95,0,completed
+ORD-1183,2026-12-15,CUST-002,customer2@example.com,CA,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1184,2026-12-08,CUST-059,customer59@example.com,US,Wireless Headphones,Electronics,2,79.99,0,completed
+ORD-1185,2026-11-06,CUST-039,customer39@example.com,United States,Standing Desk,Furniture,3,399.0,0,completed
+ORD-1186,2026-10-04,CUST-041,customer41@example.com,US,USB-C Hub,Electronics,3,49.5,0,completed
+ORD-1187,2026-12-05,CUST-003,customer3@example.com,India,Yoga Mat,Fitness,3,34.95,0,completed
+ORD-1188,2026-11-14,CUST-021,customer21@example.com,United States,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1189,2026-11-25,CUST-034,customer34@example.com,India,Notebook Set,Stationery,1,18.25,0,refunded
+ORD-1190,2026-10-29,CUST-052,customer52@example.com,US,Yoga Mat,Fitness,1,34.95,0,completed
+ORD-1191,2026-10-20,CUST-010,customer10@example.com,US,Mechanical Keyboard,Electronics,3,129.0,15,completed
+ORD-1192,2026-12-02,CUST-055,customer55@example.com,India,Gel Pens 12-Pack,Stationery,1,12.99,5,completed
+ORD-1193,2026-11-19,CUST-008,customer8@example.com,India,Dumbbell Pair,Fitness,3,59.0,15,completed
+ORD-1194,2026-12-12,CUST-025,customer25@example.com,India,Water Bottle,Fitness,1,22.5,15,completed
+ORD-1195,2026-12-02,CUST-040,customer40@example.com,India,Wireless Headphones,Electronics,2,79.99,0,completed
+ORD-1196,2026-12-20,CUST-059,customer59@example.com,India,Yoga Mat,Fitness,3,34.95,5,completed
+ORD-1197,2026-10-30,CUST-003,customer3@example.com,CA,Wireless Headphones,Electronics,1,79.99,0,completed
+ORD-1198,2026-11-10,CUST-009,customer9@example.com,CA,Dumbbell Pair,Fitness,1,59.0,15,refunded
+ORD-1199,2026-12-06,CUST-027,customer27@example.com,US,Dumbbell Pair,Fitness,3,59.0,0,pending
+ORD-1200,2026-11-23,CUST-054,customer54@example.com,UK,Mechanical Keyboard,Electronics,2,129.0,0,completed
+ORD-1201,2026-11-17,CUST-014,customer14@example.com,CA,Notebook Set,Stationery,1,18.25,0,completed
+ORD-1202,2026-12-13,CUST-035,customer35@example.com,India,Notebook Set,Stationery,1,18.25,5,completed
+ORD-1203,2026-11-19,CUST-055,customer55@example.com,US,Mechanical Keyboard,Electronics,3,129.0,0,completed
+ORD-1204,2026-09-28,CUST-002,customer2@example.com,US,Water Bottle,Fitness,1,22.5,0,cancelled
+ORD-1205,2026-09-30,CUST-014,customer14@example.com,US,Water Bottle,Fitness,2,22.5,0,completed
+ORD-1206,2026-10-10,CUST-022,customer22@example.com,US,Standing Desk,Furniture,2,399.0,0,completed
+ORD-1207,2026-11-30,CUST-009,customer9@example.com,India,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1208,2026-09-23,CUST-009,customer9@example.com,India,Wireless Headphones,Electronics,1,79.99,10,completed
+ORD-1209,2026-09-28,CUST-017,customer17@example.com,United States,USB-C Hub,Electronics,3,49.5,5,completed
+ORD-1210,2026-11-18,CUST-031,customer31@example.com,US,Mechanical Keyboard,Electronics,1,129.0,10,completed
+ORD-1211,2026-10-20,CUST-033,customer33@example.com,UK,Yoga Mat,Fitness,1,34.95,15,completed
+ORD-1212,2026-11-19,CUST-020,customer20@example.com,US,Dumbbell Pair,Fitness,1,59.0,0,cancelled
+ORD-1213,2026-12-18,CUST-028,customer28@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,15,refunded
+ORD-1214,2026-10-02,CUST-058,customer58@example.com,India,Mechanical Keyboard,Electronics,2,129.0,0,completed
+ORD-1215,2026-12-12,CUST-040,customer40@example.com,UK,Ergonomic Chair,Furniture,2,249.99,15,completed
+ORD-1216,2026-10-29,CUST-034,customer34@example.com,CA,Water Bottle,Fitness,2,22.5,10,completed
+ORD-1217,2026-12-14,CUST-055,customer55@example.com,US,Mechanical Keyboard,Electronics,2,129.0,15,pending
+ORD-1218,2026-10-21,CUST-029,customer29@example.com,CA,Gel Pens 12-Pack,Stationery,1,12.99,5,completed
+ORD-1219,2026-11-15,CUST-021,customer21@example.com,India,Mechanical Keyboard,Electronics,3,129.0,0,completed
+ORD-1220,2026-11-21,CUST-044,customer44@example.com,US,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1221,2026-11-08,CUST-048,customer48@example.com,US,Mechanical Keyboard,Electronics,1,129.0,10,completed
+ORD-1222,2026-11-03,CUST-036,customer36@example.com,US,Dumbbell Pair,Fitness,1,59.0,5,completed
+ORD-1223,2026-09-28,CUST-056,customer56@example.com,India,Gel Pens 12-Pack,Stationery,2,12.99,0,completed
+ORD-1224,2026-10-19,CUST-033,customer33@example.com,United States,Water Bottle,Fitness,3,22.5,5,completed
+ORD-1225,2026-12-02,CUST-023,customer23@example.com,India,Mechanical Keyboard,Electronics,1,129.0,0,completed
+ORD-1226,2026-12-02,CUST-055,customer55@example.com,US,Gel Pens 12-Pack,Stationery,2,12.99,10,completed
+ORD-1227,2026-12-08,CUST-002,customer2@example.com,US,Dumbbell Pair,Fitness,3,59.0,0,completed
+ORD-1228,2026-10-31,CUST-045,customer45@example.com,India,Ergonomic Chair,Furniture,1,249.99,0,completed
+ORD-1229,2026-12-15,CUST-037,customer37@example.com,CA,USB-C Hub,Electronics,1,49.5,0,completed
+ORD-1230,2026-11-28,CUST-006,customer6@example.com,United States,Wireless Headphones,Electronics,2,79.99,5,completed
+ORD-1231,2026-10-31,CUST-024,customer24@example.com,US,USB-C Hub,Electronics,1,49.5,10,completed
+ORD-1232,2026-10-12,CUST-010,customer10@example.com,US,Wireless Headphones,Electronics,2,79.99,0,completed
+ORD-1233,2026-12-15,CUST-029,customer29@example.com,CA,Ergonomic Chair,Furniture,2,249.99,10,completed
+ORD-1234,2026-11-26,CUST-014,customer14@example.com,US,Ergonomic Chair,Furniture,1,249.99,5,completed
+ORD-1235,2026-11-28,CUST-032,customer32@example.com,US,Water Bottle,Fitness,1,22.5,0,completed
+ORD-1236,2026-09-22,CUST-004,customer4@example.com,United States,Water Bottle,Fitness,1,22.5,0,completed
+ORD-1237,2026-11-02,CUST-019,customer19@example.com,US,Ergonomic Chair,Furniture,1,249.99,5,completed
+ORD-1238,2026-11-09,CUST-009,customer9@example.com,UK,USB-C Hub,Electronics,3,49.5,0,completed
+ORD-1239,2026-11-11,CUST-005,customer5@example.com,US,Notebook Set,Stationery,3,18.25,0,completed
+ORD-1240,2026-10-01,CUST-059,customer59@example.com,US,Yoga Mat,Fitness,1,34.95,10,completed
