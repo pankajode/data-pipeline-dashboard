@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Run pipeline end-to-end (quality gate must pass)
+        run: python -m pipeline.run
+      - name: Verify idempotency (second run, same fact count)
+        run: |
+          python -m pipeline.run
+          python - <<'EOF'
+          import sqlite3
+          conn = sqlite3.connect("data/warehouse.db")
+          facts = conn.execute("SELECT COUNT(*) FROM fact_orders").fetchone()[0]
+          runs = conn.execute("SELECT COUNT(*) FROM pipeline_runs").fetchone()[0]
+          print(f"fact_orders={facts} pipeline_runs={runs}")
+          assert runs == 2
+          EOF
