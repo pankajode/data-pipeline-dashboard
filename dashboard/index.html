@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Pipeline Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Data Pipeline Dashboard</h1>
+  <p id="run-info">Loading pipeline status…</p>
+</header>
+
+<section class="cards" id="cards"></section>
+
+<main>
+  <section class="panel wide">
+    <h2>Daily revenue</h2>
+    <canvas id="daily-chart" height="220"></canvas>
+  </section>
+  <section class="panel">
+    <h2>Top products</h2>
+    <table id="top-products"></table>
+  </section>
+  <section class="panel">
+    <h2>Revenue by category</h2>
+    <table id="by-category"></table>
+  </section>
+  <section class="panel">
+    <h2>Revenue by country</h2>
+    <table id="by-country"></table>
+  </section>
+  <section class="panel">
+    <h2>Data-quality checks (latest run)</h2>
+    <table id="quality"></table>
+  </section>
+  <section class="panel wide">
+    <h2>Quarantined rows</h2>
+    <table id="quarantine"></table>
+  </section>
+</main>
+
+<footer>Built by Pankaj Ode · Python ETL → SQLite warehouse → this dashboard</footer>
+<script src="app.js"></script>
+</body>
+</html>
