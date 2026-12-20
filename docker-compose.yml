@@ -1,0 +1,21 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      QUALITY_THRESHOLD: "0.90"
+    volumes:
+      - warehouse:/app/data   # SQLite warehouse survives restarts
+    restart: unless-stopped
+
+  # Optional scheduled ETL: runs the pipeline every hour.
+  scheduler:
+    build: .
+    command: ["python", "scripts/schedule.py", "--interval", "3600"]
+    volumes:
+      - warehouse:/app/data
+    profiles: ["scheduled"]   # start with: docker compose --profile scheduled up
+
+volumes:
+  warehouse:
