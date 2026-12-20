@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="system-ui, sans-serif">
+  <rect width="880" height="420" rx="16" fill="#0f172a"/>
+  <text x="32" y="52" font-size="26" font-weight="700" fill="#e2e8f0">Data Pipeline Dashboard</text>
+  <text x="32" y="78" font-size="14" fill="#94a3b8">Latest run: success · 232 loaded · 8 quarantined · quality score 96.7%</text>
+  <g font-size="13" fill="#94a3b8">
+    <rect x="32" y="104" width="184" height="92" rx="12" fill="#1e293b"/>
+    <text x="50" y="134">REVENUE</text>
+    <text x="50" y="172" font-size="30" font-weight="700" fill="#38bdf8">$31,329</text>
+    <rect x="232" y="104" width="184" height="92" rx="12" fill="#1e293b"/>
+    <text x="250" y="134">ORDERS</text>
+    <text x="250" y="172" font-size="30" font-weight="700" fill="#38bdf8">232</text>
+    <rect x="432" y="104" width="184" height="92" rx="12" fill="#1e293b"/>
+    <text x="450" y="134">AVG ORDER VALUE</text>
+    <text x="450" y="172" font-size="30" font-weight="700" fill="#38bdf8">$161</text>
+    <rect x="632" y="104" width="216" height="92" rx="12" fill="#1e293b"/>
+    <text x="650" y="134">CUSTOMERS</text>
+    <text x="650" y="172" font-size="30" font-weight="700" fill="#38bdf8">59</text>
+  </g>
+  <rect x="32" y="220" width="816" height="164" rx="12" fill="#1e293b"/>
+  <text x="50" y="250" font-size="16" font-weight="600" fill="#e2e8f0">Daily revenue</text>
+  <g fill="#38bdf8">
+    <rect x="56" y="318" width="18" height="44"/><rect x="86" y="292" width="18" height="70"/>
+    <rect x="116" y="306" width="18" height="56"/><rect x="146" y="272" width="18" height="90"/>
+    <rect x="176" y="300" width="18" height="62"/><rect x="206" y="282" width="18" height="80"/>
+    <rect x="236" y="312" width="18" height="50"/><rect x="266" y="262" width="18" height="100"/>
+    <rect x="296" y="296" width="18" height="66"/><rect x="326" y="278" width="18" height="84"/>
+    <rect x="356" y="308" width="18" height="54"/><rect x="386" y="286" width="18" height="76"/>
+    <rect x="416" y="268" width="18" height="94"/><rect x="446" y="302" width="18" height="60"/>
+    <rect x="476" y="290" width="18" height="72"/><rect x="506" y="274" width="18" height="88"/>
+    <rect x="536" y="314" width="18" height="48"/><rect x="566" y="284" width="18" height="78"/>
+    <rect x="596" y="298" width="18" height="64"/><rect x="626" y="266" width="18" height="96"/>
+    <rect x="656" y="304" width="18" height="58"/><rect x="686" y="288" width="18" height="74"/>
+    <rect x="716" y="276" width="18" height="86"/><rect x="746" y="310" width="18" height="52"/>
+    <rect x="776" y="294" width="18" height="68"/><rect x="806" y="280" width="18" height="82"/>
+  </g>
+</svg>
